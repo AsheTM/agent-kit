@@ -5,7 +5,7 @@ description: Write and make a commit in a git repository, with Conventional Comm
 
 # Commit
 
-1. **Branch.** Check the current branch (`git branch --show-current`). If it is the default branch (`main`, `master`) or `develop`, stop: create or pick the right branch with the `branch` skill first.
+1. **Branch.** Check the current branch (`git branch --show-current`). If it is the default branch (`main`, `master`) or `develop`, do not commit there: follow the `branch` skill to pick or create the right branch (`git switch -c <branch>` keeps the uncommitted changes), then go on here. Ask the user only if the `branch` skill cannot decide.
 2. **Scope.** Stage only the files of this change: `git add <files>`, never `git add -A` or `git add .`. Leave untracked files the user did not ask for (for example `.npmrc`).
 3. **Message.** Conventional Commits, following the style of the last commits (`git log --oneline -20`):
    - change in a package of a monorepo: `type(<pkg>): Capitalized subject`, for example `fix(ng-ether): Read the balance only with a connected account`
