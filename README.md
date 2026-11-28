@@ -25,13 +25,6 @@ Load the plugins from a clone, without installing them:
 claude --plugin-dir ./plugins
 ```
 
-Check the marketplace and a plugin:
-
-```bash
-claude plugin validate .
-claude plugin validate plugins/ashetm-git
-```
-
 Each plugin's README lists its own tests.
 
 ## License
