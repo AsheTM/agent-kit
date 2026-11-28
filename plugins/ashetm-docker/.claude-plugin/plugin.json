@@ -1,8 +1,11 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
   "name": "ashetm-docker",
-  "description": "Docker image workflow: write, build, run and check an image",
+  "description": "Docker workflow: Dockerfiles for any stack, image build, run, check and scan, and the CI pipeline run locally in containers",
   "version": "0.1.0",
+  "dependencies": [
+    "ashetm-git"
+  ],
   "author": {
     "name": "DAWOUD Haitham"
   }
