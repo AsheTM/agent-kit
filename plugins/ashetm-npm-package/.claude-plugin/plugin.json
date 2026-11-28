@@ -1,0 +1,10 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ashetm-npm-package",
+  "description": "Audit, feature, fix, upgrade, release, publish and verification workflows for npm packages",
+  "version": "0.1.0",
+  "dependencies": ["ashetm-git"],
+  "author": {
+    "name": "DAWOUD Haitham"
+  }
+}

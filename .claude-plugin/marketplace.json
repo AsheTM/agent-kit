@@ -9,6 +9,11 @@
       "name": "ashetm-git",
       "source": "./plugins/ashetm-git",
       "description": "Git workflow: branches (git flow or trunk-based), commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, and hooks that block Claude attribution and force-pushes to main or master"
+    },
+    {
+      "name": "ashetm-npm-package",
+      "source": "./plugins/ashetm-npm-package",
+      "description": "Audit, feature, fix, upgrade, release, publish and verification workflows for npm packages"
     }
   ]
 }
