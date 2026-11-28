@@ -1,0 +1,16 @@
+{
+  "description": "Block Claude attribution in commits, issues, PRs / MRs and releases (gh, glab, Bitbucket), including message files, and force-pushes to main or master",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/git-guard.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
