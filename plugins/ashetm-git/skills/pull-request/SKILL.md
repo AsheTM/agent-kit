@@ -17,4 +17,5 @@ description: Push a branch and open a GitHub pull request, GitLab merge request 
    - GitHub: `gh pr create --base <target> --title "<title>" --body-file <file> --label <labels> --assignee @me`
    - GitLab: `glab mr create --target-branch <target> --title "<title>" --description "<body>" --label <labels> --assignee @me`
    - Bitbucket: as the `host` skill says
-7. Give the user the link. Merge only when the user asks, with the merge method the repository uses.
+7. **Check the assignee**: `gh pr view <N> --json assignees --jq ".assignees[].login"` or `glab mr view <N>`. If it is empty, add it: `gh pr edit <N> --add-assignee @me` or `glab mr update <N> --assignee @me`.
+8. Give the user the link. Merge only when the user asks, with the merge method the repository uses.
