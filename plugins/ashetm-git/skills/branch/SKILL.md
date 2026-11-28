@@ -26,5 +26,5 @@ description: Pick or create the right git branch for a change, following the rep
 
    trunk-based: `feat/`, `fix/`, `docs/` or `chore/<name>`, from the default branch, merged back into it.
 4. **Name.** `<name>` is short kebab-case (`feat/wallet-balance`), or the issue key if the repository does so (`fix/42-null-balance`, `feat/PROJ-12-login`). For a package version, the calling skill gives it (for example `feat/@ashetm/ng-ether@v20`).
-5. **Switch.** If a branch for this change already exists, `git switch <branch>`. Otherwise `git switch -c <branch> origin/<from>`.
+5. **Switch.** If a branch for this change already exists, `git switch <branch>`. Otherwise `git switch -c <branch> --no-track origin/<from>`: without `--no-track`, a plain `git push` could push to `<from>`. The first push sets the upstream (`git push -u origin <branch>`).
 6. **Never** commit directly on the default branch or `develop`.

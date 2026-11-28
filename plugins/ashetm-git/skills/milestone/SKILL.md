@@ -49,7 +49,7 @@ Then, before the loop:
    - Bitbucket: ask the user to create the Jira version, or use the REST API as the `host` skill says
 2. **Create the missing issues** with the `issue` skill, without its approval step, in the milestone (`--milestone "<title>"`).
 3. **Assign the existing issues** to the milestone: `gh issue edit <N> --milestone "<title>"` or `glab issue update <N> --milestone "<title>"`.
-4. **Integration branch**: `git fetch`, then create the milestone branch (`git switch -c <milestone-branch> origin/<from>`), or update the chosen `develop` or default branch (`git switch <branch>`, `git pull --ff-only`).
+4. **Integration branch**: `git fetch`, then create the milestone branch (`git switch -c <milestone-branch> --no-track origin/<from>`), or update the chosen `develop` or default branch (`git switch <branch>`, `git pull --ff-only`).
 
 ## 4. Loop, one issue at a time
 
