@@ -1,6 +1,6 @@
 {
   "name": "ashetm",
-  "description": "Claude Code plugins for the @ashetm projects",
+  "description": "Claude Code plugins for git workflows and npm package maintenance",
   "owner": {
     "name": "DAWOUD Haitham"
   },
@@ -8,7 +8,7 @@
     {
       "name": "ashetm-git",
       "source": "./plugins/ashetm-git",
-      "description": "Git workflow: branches (git flow or trunk-based), commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, and hooks that block Claude attribution and force-pushes to main or master"
+      "description": "Git workflow: branches (git flow or trunk-based), commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, and a hook that keeps messages clean (no tool trailers) and blocks force-pushes to main or master"
     },
     {
       "name": "ashetm-npm-package",
