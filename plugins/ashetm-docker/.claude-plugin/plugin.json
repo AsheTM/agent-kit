@@ -1,0 +1,9 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ashetm-docker",
+  "description": "Docker image workflow: write, build, run and check an image",
+  "version": "0.1.0",
+  "author": {
+    "name": "DAWOUD Haitham"
+  }
+}

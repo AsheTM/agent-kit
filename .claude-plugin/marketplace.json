@@ -14,6 +14,11 @@
       "name": "ashetm-npm-package",
       "source": "./plugins/ashetm-npm-package",
       "description": "Audit, feature, fix, upgrade, release, publish and verification workflows for npm packages"
+    },
+    {
+      "name": "ashetm-docker",
+      "source": "./plugins/ashetm-docker",
+      "description": "Docker image workflow: write, build, run and check an image"
     }
   ]
 }
