@@ -1,5 +1,5 @@
 {
-  "description": "Block Claude attribution in commits, issues, PRs / MRs and releases (gh, glab, Bitbucket), including message files, and force-pushes to main or master",
+  "description": "Keep commit, issue, PR / MR and release messages clean (no Co-Authored-By: Claude or Generated with Claude Code lines, gh, glab, Bitbucket, message files included), and block force-pushes to main or master",
   "hooks": {
     "PreToolUse": [
       {
