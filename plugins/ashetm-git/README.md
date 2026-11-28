@@ -1,6 +1,6 @@
 # ashetm-git
 
-Git workflow skills for Claude Code on GitHub, GitLab and Bitbucket: branches, commits, issues, pull requests and whole milestones, with a hook that blocks Claude attribution and force-pushes to `main` or `master`.
+Git workflow skills for Claude Code on GitHub, GitLab and Bitbucket: branches, commits, issues, pull requests and whole milestones, with a hook that keeps messages clean and blocks force-pushes to `main` or `master`.
 
 ## Install
 
@@ -26,7 +26,7 @@ Claude uses a skill when your request matches it, or you call it with `/ashetm-g
 
 `git-guard` runs before every Bash and PowerShell command and blocks:
 
-- Claude attribution (`Co-Authored-By: Claude`, "Generated with Claude Code") in `git commit`, `gh` / `glab` issues, pull or merge requests and releases, Bitbucket calls, and the message files they read (`--body-file`, `-F`, `--notes-file`, `--file`)
+- tool trailers (`Co-Authored-By: Claude`, "Generated with Claude Code") in `git commit`, `gh` / `glab` issues, pull or merge requests and releases, Bitbucket calls, and the message files they read (`--body-file`, `-F`, `--notes-file`, `--file`)
 - force-pushes to `main` or `master`
 
 ## Requirements

@@ -22,7 +22,7 @@ export function check(command, cwd = process.cwd()) {
   const publishing =
     /\bgit\b[^\n]*\bcommit\b|\bgh\s+(pr|release|issue)\b|\bglab\s+(mr|release|issue)\b|\b(bb|bitbottle)\s+(pr|issue)\b|api\.bitbucket\.org/;
   if (publishing.test(command) && attribution.test(command + readMessageFiles(command, cwd))) {
-    return 'No Claude attribution in commits, PRs, issues or releases: remove the Co-Authored-By / Generated with line.';
+    return 'Keep the message clean: remove the Co-Authored-By: Claude / Generated with Claude Code line from the commit, issue, PR or release.';
   }
 
   const push = /\bgit\b[^\n]*\bpush\b/;
