@@ -1,37 +1,21 @@
 # agent-kit
 
-Claude Code plugins for working on git repositories and npm packages, published as the `ashetm` marketplace.
+Claude Code plugins for the day-to-day work on git repositories, published as the `ashetm` marketplace.
 
-## Install
+The plugins share the same rules:
 
-In Claude Code:
-
-```text
-/plugin marketplace add AsheTM/agent-kit
-/plugin install ashetm-git@ashetm
-```
+- **Ask first.** Claude shows the plan, the issue or the pull request and waits for your OK before acting. Long runs (a milestone, a release) ask once, at the start.
+- **Fit the repository.** Git flow or trunk-based, `main` or `master`, GitHub, GitLab or Bitbucket: the skills detect what the repository uses and follow it.
+- **Clean messages.** Commits, issues, pull requests and releases describe the change only, with no tool trailers or "generated with" lines, checked by a hook.
+- **Never destructive on their own.** No force-push to `main` or `master`, no merge unless you ask.
 
 ## Plugins
 
-### ashetm-git
+Each plugin's README explains how to install and use it.
 
-Git workflow for GitHub, GitLab and Bitbucket. Claude uses these skills when your request matches them, or you call them with `/ashetm-git:<skill>`.
-
-| Skill | What it does |
+| Plugin | What it does |
 | --- | --- |
-| `branch` | Picks or creates the branch for a change. Detects git flow (`develop`) or trunk-based, and follows the branch names the repository already uses. |
-| `commit` | Conventional Commits in the style of the repository, only the files of the change, after your approval. Rewrites the branch history (squash, fixup, reword) when you ask. |
-| `host` | Detects the host and its CLI (`gh`, `glab`, or a Bitbucket CLI / REST API), checks the login, and picks labels from the existing ones. |
-| `issue` | Creates an issue: checks for duplicates, drafts it, labels it, and waits for your approval. |
-| `pull-request` | Opens a pull request or merge request to the right target branch, with `Closes #N` lines. Never merges unless you ask. |
-| `milestone` | Works through every open issue of a milestone, one branch per issue merged with `--no-ff`, with one approval at the start, then opens the pull request. |
-
-The plugin also has a hook that blocks:
-
-- Claude attribution (`Co-Authored-By: Claude`, "Generated with Claude Code") in commits, issues, pull requests and releases
-- force-pushes to `main` or `master`
-
-Requirements: `git`, and `gh` or `glab` logged in for issues and pull requests. The hook needs Node.js.
+| [ashetm-git](plugins/ashetm-git/README.md) | Branches, commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, with a hook that keeps messages clean and blocks force-pushes to `main` or `master`. |
 
 ## Development
 
@@ -41,12 +25,7 @@ Load the plugins from a clone, without installing them:
 claude --plugin-dir ./plugins
 ```
 
-Check a plugin and run the hook tests:
-
-```bash
-claude plugin validate plugins/ashetm-git
-node --test plugins/ashetm-git/hooks/*.test.mjs
-```
+Each plugin's README lists its own tests.
 
 ## License
 
