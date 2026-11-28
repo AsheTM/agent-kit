@@ -1,6 +1,6 @@
 # agent-kit
 
-Claude Code plugins for the day-to-day work on git repositories, published as the `ashetm` marketplace.
+Claude Code plugins for the day-to-day work on git repositories and npm packages, published as the `ashetm` marketplace.
 
 The plugins share the same rules:
 
@@ -16,6 +16,7 @@ Each plugin's README explains how to install and use it.
 | Plugin | What it does |
 | --- | --- |
 | [ashetm-git](plugins/ashetm-git/README.md) | Branches, commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, with a hook that keeps messages clean and blocks force-pushes to `main` or `master`. |
+| [ashetm-npm-package](plugins/ashetm-npm-package/README.md) | Audit, features, fixes, framework upgrades, releases and publishing for npm packages, with any package manager or release tool. Uses ashetm-git. |
 
 ## Development
 
