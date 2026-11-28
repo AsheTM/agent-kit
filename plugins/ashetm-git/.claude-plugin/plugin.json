@@ -2,7 +2,7 @@
   "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
   "name": "ashetm-git",
   "description": "Git workflow: branches (git flow or trunk-based), commits, issues, pull requests and whole milestones on GitHub, GitLab or Bitbucket, and a hook that keeps messages clean (no tool trailers) and blocks force-pushes to main or master",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "DAWOUD Haitham"
   }
